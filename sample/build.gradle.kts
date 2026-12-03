@@ -12,14 +12,9 @@ kotlin {
 }
 
 dependencies {
-    implementation(project(":media-picker"))
-    implementation(project(":media-picker-compose"))
+    implementation(project(":shared"))
 
     implementation(libs.androidx.activity.compose)
-    implementation(libs.compose.runtime)
-    implementation(libs.compose.foundation)
-    implementation(libs.compose.material3)
-    implementation(libs.compose.ui)
     implementation(libs.compose.uiToolingPreview)
     debugImplementation(libs.compose.uiTooling)
 }

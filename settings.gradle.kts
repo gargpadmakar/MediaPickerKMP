@@ -29,4 +29,5 @@ dependencyResolutionManagement {
 
 include(":media-picker")
 include(":media-picker-compose")
+include(":shared")
 include(":sample")

@@ -4,5 +4,11 @@
 <dict>
 	<key>CADisableMinimumFrameDurationOnPhone</key>
 	<true/>
+	<key>NSCameraUsageDescription</key>
+	<string>This application requires access to the camera to capture photos and videos.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>This application requires access to your photo library to select media.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>This application requires microphone access when recording video.</string>
 </dict>
 </plist>
